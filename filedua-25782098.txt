@@ -1,0 +1,138 @@
+Microsoft Windows [Version 10.0.26200.7840]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\User>git init proj-25782098
+Reinitialized existing Git repository in C:/Users/User/proj-25782098/.git/
+
+C:\Users\User>cd proj-25782098
+
+C:\Users\User\proj-25782098>dir /A:H
+ Volume in drive C is Windows-SSD
+ Volume Serial Number is A667-4C1D
+
+ Directory of C:\Users\User\proj-25782098
+
+03/02/2026  10:12 AM    <DIR>          .git
+               0 File(s)              0 bytes
+               1 Dir(s)  79,762,038,784 bytes free
+
+C:\Users\User\proj-25782098>git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        filedua-25782098.txt
+        filesatu-25782098.txt
+        filetiga-25782098.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\User\proj-25782098>git add *
+
+C:\Users\User\proj-25782098>git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   filedua-25782098.txt
+        new file:   filesatu-25782098.txt
+        new file:   filetiga-25782098.txt
+
+
+C:\Users\User\proj-25782098>git commit -m "Commit 1 - NPM 25782098"
+[master (root-commit) 167e2d8] Commit 1 - NPM 25782098
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 filedua-25782098.txt
+ create mode 100644 filesatu-25782098.txt
+ create mode 100644 filetiga-25782098.txt
+
+C:\Users\User\proj-25782098>git status
+On branch master
+nothing to commit, working tree clean
+
+C:\Users\User\proj-25782098>git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   filesatu-25782098.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+C:\Users\User\proj-25782098>git add *
+
+C:\Users\User\proj-25782098>git commit -m "edit filesatu-25782098.txt"
+[master a7efb3f] edit filesatu-25782098.txt
+ 1 file changed, 1 insertion(+)
+
+C:\Users\User\proj-25782098>git log
+commit a7efb3f82be919bf761a48c191e54c8bacf211e7 (HEAD -> master)
+Author: Haikal Ahnaf Yahya <contoh@haikalyahya73@gmail.com>
+Date:   Mon Mar 2 10:20:05 2026 +0700
+
+    edit filesatu-25782098.txt
+
+commit 167e2d8e53e468b95bd3e797b309988e65dad2cf
+Author: Haikal Ahnaf Yahya <contoh@haikalyahya73@gmail.com>
+Date:   Mon Mar 2 10:16:14 2026 +0700
+
+    Commit 1 - NPM 25782098
+
+C:\Users\User\proj-25782098>git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   filedua-25782098.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+C:\Users\User\proj-25782098>git add *
+
+C:\Users\User\proj-25782098>git commit -m "edit filedua-25782098.txt"
+[master a4032f0] edit filedua-25782098.txt
+ 1 file changed, 1 insertion(+)
+
+C:\Users\User\proj-25782098>git log
+commit a4032f01a10ade53cdcdcb40a60a86af4dadae4f (HEAD -> master)
+Author: Haikal Ahnaf Yahya <contoh@haikalyahya73@gmail.com>
+Date:   Mon Mar 2 10:24:41 2026 +0700
+
+    edit filedua-25782098.txt
+
+commit a7efb3f82be919bf761a48c191e54c8bacf211e7
+Author: Haikal Ahnaf Yahya <contoh@haikalyahya73@gmail.com>
+Date:   Mon Mar 2 10:20:05 2026 +0700
+
+    edit filesatu-25782098.txt
+
+commit 167e2d8e53e468b95bd3e797b309988e65dad2cf
+Author: Haikal Ahnaf Yahya <contoh@haikalyahya73@gmail.com>
+Date:   Mon Mar 2 10:16:14 2026 +0700
+
+    Commit 1 - NPM 25782098
+
+C:\Users\User\proj-25782098>git tag
+
+C:\Users\User\proj-25782098>git tag v1.0.
+fatal: 'v1.0.' is not a valid tag name.
+
+C:\Users\User\proj-25782098>git tag v1.0.0
+
+C:\Users\User\proj-25782098>git show
+commit a4032f01a10ade53cdcdcb40a60a86af4dadae4f (HEAD -> master, tag: v1.0.0)
+Author: Haikal Ahnaf Yahya <contoh@haikalyahya73@gmail.com>
+Date:   Mon Mar 2 10:24:41 2026 +0700
+
+    edit filedua-25782098.txt
+
+diff --git a/filedua-25782098.txt b/filedua-25782098.txt
+index e69de29..25aa512 100644
+--- a/filedua-25782098.txt
++++ b/filedua-25782098.txt
+@@ -0,0 +1 @@
++CONTOH ke 2
